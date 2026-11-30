@@ -1,189 +1,216 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: I-Hsiang Kuo
+  label: Research Assistant, Taiwan Axion Search Experiment with Haloscope (TASEH)
+  email: yihsiangk@gmail.com
+  location: Taoyuan, Taiwan
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: Experimental physicist working on axion dark matter searches, with a background in theoretical physics (general relativity, quantum information in cosmological spacetimes).
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: ihsiangkuo
+    - network: ORCID
+      username: 0009-0001-4125-7203
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
+      - institution: National Tsing Hua University
+        location: Hsinchu, Taiwan
         area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
+        studyType: M.S.
+        start_date: 2021-09
+        end_date: 2023-07
+        score: "GPA: 4.12/4.3"
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
+      - institution: National Central University
+        location: Taoyuan, Taiwan
         area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+        studyType: B.S.
+        start_date: 2017-09
+        end_date: 2021-06
+        score: "Average grade: 85.28/100"
+
+    Research Experience:
+      - company: Taiwan Axion Search Experiment with Haloscope (TASEH), National Central University
+        position: Research Assistant (Advisors - Yung-Fu Chen, Yuan-Hann Chang)
+        location: Taoyuan, Taiwan
+        start_date: 2024-04
+        end_date: present
         highlights:
-          - Description 1.
-          - Description 2.
+          - Developed comprehensive research plans with objectives and time schedule.
+          - Employed statistical data analysis techniques to analyze data.
 
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: National Tsing Hua University
+        position: Graduate Student (Advisor - Chong-Sun Chu)
+        location: Hsinchu, Taiwan
+        start_date: 2021-09
+        end_date: 2023-08
         highlights:
-          - Relativity
-          - Description 2.
+          - Performed physics related calculations (on topics such as general relativity).
+          - Collaborated with the professors and external speakers to host speeches and seminars.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: National Central University
+        position: Undergraduate Student (Advisor - Chiang-Mei Chen)
+        location: Taoyuan, Taiwan
+        start_date: 2019-07
+        end_date: 2021-06
         highlights:
-          - Description 1.
-          - Description 2.
+          - Conducted reviews on various literature on general relativity and discussed implications of current findings.
+          - Handled administrative tasks related to the lab and assisted with miscellaneous affairs.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+    Conference Presentations:
+      - company: Frontiers in Axion Haloscope Experiment (International Workshop)
+        position: Oral Presenter
+        location: Taoyuan, Taiwan
+        start_date: 2026-09
+        end_date: 2026-09
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Presented "Pulse Tube Induced Systematic Effects and Their Characterization" at an axion haloscope workshop featuring TASEH, IBS (Korea), and HAYSTAC/ALPHA.
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - company: 54th SLAC Summer Institute (SSI 2026), SLAC National Accelerator Laboratory
+        position: Participant
+        location: Menlo Park, CA, USA
+        start_date: 2026-08
+        end_date: 2026-08
+        highlights:
+          - Attended lectures and topical sessions on particle physics, astrophysics, and cosmology.
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - company: Annual Meeting of the Physical Society of Taiwan, 2026
+        position: Poster Presenter
+        location: Changhua, Taiwan
+        start_date: 2026-01
+        end_date: 2026-01
+        highlights:
+          - Presented the poster "Search for Axion Dark Matter with a Haloscope."
+
+      - company: 2025 Forum and Annual Meeting for the Science Vanguard Research Program
+        position: Poster Presenter
+        location: Taoyuan, Taiwan
+        start_date: 2025-06
+        end_date: 2025-06
+        highlights:
+          - Presented "Search for Axion Dark Matter with Haloscope" on behalf of the TASEH group.
+
+      - company: Annual Meeting of the Physical Society of Taiwan, 2025
+        position: Participant
+        location: Kaohsiung, Taiwan
+        start_date: 2025-01
+        end_date: 2025-01
+        highlights:
+          - Attended keynote speeches and technical sessions by distinguished experts in the field.
+
+      - company: 2024 CHiP (Center of High Energy and High Field Physics) Annual Meeting
+        position: Presenter
+        location: Yilan, Taiwan
+        start_date: 2024-11
+        end_date: 2024-11
+        highlights:
+          - Presented "Experimental Plan and Execution for Axion Haloscope Detection at 8.8 μeV" on behalf of the TASEH group.
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: Axion Haloscope Search with TASEH Phase II Experiment and Its Preliminary Results
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - TASEH Collaboration (I.-H. Kuo)
+        publisher: In preparation (expected Dec. 2026)
+        releaseDate: 2026-12
+        summary: Led primary data analysis for the axion search.
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+      - title: Searching for Axion Dark Matter with Axion Haloscopes
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+          - I.-H. Kuo
+        publisher: Physics Bimonthly, Physical Society of Taiwan (submitted, in Chinese)
+        releaseDate: 2026-06
+        summary: Article introducing the axion as a dark matter candidate and the principle of axion detection with resonant-cavity haloscopes.
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+      - title: 2+1 Dimensional Pseudo Entropy for Cosmological Expansion
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - I.-H. Kuo
+        publisher: Master's thesis, National Tsing Hua University, 41 pages
+        releaseDate: 2023-08
+        summary: Investigated pseudo entropy and tested the area law in a (2+1)-dimensional expanding cosmological metric, analyzing time-dependent quantum state dynamics and applying quantum quench frameworks to uncover non-equilibrium phenomena.
+
+    Work Experience:
+      - company: Compulsory Military Service
+        position: Private
+        location: Taoyuan, Taiwan
+        start_date: 2023-09
+        end_date: 2023-12
+        highlights:
+          - Assisted in the review and delivery of official documents; executed tasks and directions provided by superiors.
+          - Managed and maintained inventory of various supplies on the camp site, including supply management and documentation.
+
+      - company: 27th International Summer Institute on Phenomenology of Elementary Particle Physics and Cosmology
+        position: Assistant (Part-Time)
+        location: Nantou, Taiwan
+        start_date: 2023-08
+        end_date: 2023-08
+        highlights:
+          - Arranged and organized schedule for the lectures; coordinated with staff to develop run-down.
+          - Planned the venue set up; designed seating arrangements and stage positioning.
+
+      - company: Private Physics Tutor
+        position: Tutor (Part-Time)
+        location: Hsinchu, Taiwan
+        start_date: 2021-09
+        end_date: 2022-01
+        highlights:
+          - Tutored undergraduate General Physics.
+
+      - company: Wen Yu Cram School
+        position: Tutor (Part-Time)
+        location: Keelung, Taiwan
+        start_date: 2021-09
+        end_date: 2022-01
+        highlights:
+          - Provided tutoring support for elementary and junior high students.
+
+    Extracurricular Activities:
+      - company: Departmental Badminton Team, Department of Physics, NCU
+        position: Captain
+        location: Taoyuan, Taiwan
+        start_date: 2018-09
+        end_date: 2019-09
+        highlights:
+          - Managed the badminton team's finances and income; contacted and liaised with potential sponsors about issues with sponsorship.
+
+    Awards:
+      - title: 1st Place, National College Badminton Championship Physics Department (Group)
+        date: 2022-12
+        awarder: Department of Physics, National Changhua University of Education
+
+      - title: 1st Place, National College Badminton Championship Physics Department (Group)
+        date: 2020-12
+        awarder: Department of Physics, National Taiwan Normal University
+
+      - title: 2nd Place, National College Badminton Championship Physics Department (Group)
+        date: 2019-12
+        awarder: Department of Physics, National Cheng Kung University
+
+      - title: 4th Place, Division of the Badminton Inter-Department Cup
+        date: 2018-12
+        awarder: National Central University
+
+    Certificates:
+      - name: Japanese-Language Proficiency Test (N3)
+        date: 2021-01
+        issuer: Japan Foundation; Japan Educational Exchanges and Services; Japan-Taiwan Exchange Association
+        icon: fa-solid fa-language
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Analysis tools
+        icon: fa-solid fa-chart-line
+        keywords: "Python programming; numerical calculation and data analysis in the TASEH group"
+
+      - name: IT experience
+        icon: fa-solid fa-network-wired
+        keywords: "2 years as network administrator for the Department of Physics at NCU (department website maintenance, network setup and management)"
 
     Languages:
-      - name: German
+      - name: Chinese
         summary: "Native speaker"
 
       - name: English
-        summary: "Fluent"
+        summary: "Advanced"
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Japanese
+        summary: "JLPT N3"
